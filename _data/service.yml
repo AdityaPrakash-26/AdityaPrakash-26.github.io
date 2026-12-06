@@ -3,13 +3,13 @@
 
 teaching:
   - date: Fall 2024
-    role: Teaching Associate
-    place: Emory University
-    course: TATT 610
-  - date: Fall 2024
     role: Teaching Assistant
     place: Emory University
     course: QTM 151 Introduction to Statistical Computing II
+  - date: Summer 2024
+    role: Teaching Associate
+    place: Emory University
+    course: TATT 610
   - date: Spring 2024
     role: Teaching Assistant
     place: Emory University
