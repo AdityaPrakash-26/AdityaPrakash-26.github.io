@@ -1,0 +1,11 @@
+# Service entries, shown on _pages/service.md. Newest first.
+# List the venue and role only. Never paper titles or review text: peer review is confidential.
+
+conference:
+  - year: 2026
+    text: NeurIPS JUDGe Workshop, Reviewer
+  - year: 2026
+    text: NeurIPS AI-Native Academia Workshop, Reviewer
+
+journal_reviewer:
+  - Journal of Medical Imaging (JMI)
