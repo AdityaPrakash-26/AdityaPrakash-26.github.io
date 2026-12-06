@@ -49,12 +49,23 @@ nav_order: 3
     color: var(--global-text-color-light);
     font-variant-numeric: tabular-nums;
   }
+  .service-place {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
   .service-plain {
     font-size: 0.95rem;
     line-height: 1.8;
     margin-bottom: 1.4rem;
   }
 </style>
+
+<h2 class="section-heading">Teaching Experience</h2>
+<ul class="service-list">
+  {% for item in site.data.service.teaching %}
+    <li><span class="service-date">{{ item.date }}</span><span>{{ item.role }}, <span class="service-place">{{ item.place }}</span>, {{ item.course }}</span></li>
+  {% endfor %}
+</ul>
 
 <h2 class="section-heading">Conference Service</h2>
 <ul class="service-list">

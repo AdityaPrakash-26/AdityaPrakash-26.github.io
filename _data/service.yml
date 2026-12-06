@@ -1,6 +1,28 @@
 # Service entries, shown on _pages/service.md. Newest first.
 # List the venue and role only. Never paper titles or review text: peer review is confidential.
 
+teaching:
+  - date: Fall 2024
+    role: Teaching Associate
+    place: Emory University
+    course: TATT 610
+  - date: Fall 2024
+    role: Teaching Assistant
+    place: Emory University
+    course: QTM 151 Introduction to Statistical Computing II
+  - date: Spring 2024
+    role: Teaching Assistant
+    place: Emory University
+    course: QTM 151 Introduction to Statistical Computing II
+  - date: Spring 2024
+    role: Teaching Assistant
+    place: Emory University
+    course: CS 326 Analysis of Algorithms
+  - date: Fall 2023
+    role: Teaching Assistant
+    place: Emory University
+    course: CS 326 Analysis of Algorithms
+
 conference:
   - year: 2026
     text: NeurIPS JUDGe Workshop, Reviewer
