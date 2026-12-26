@@ -53,6 +53,11 @@ nav_order: 3
     text-decoration: underline;
     text-underline-offset: 2px;
   }
+  .service-note {
+    display: block;
+    font-size: 0.88rem;
+    color: var(--global-text-color-light);
+  }
   .service-plain {
     font-size: 0.95rem;
     line-height: 1.8;
@@ -70,7 +75,7 @@ nav_order: 3
 <h2 class="section-heading">Talks</h2>
 <ul class="service-list">
   {% for item in site.data.service.talks %}
-    <li><span class="service-date">{{ item.date }}</span><span>{{ item.role }}, <span class="service-place">{{ item.place }}</span>, {{ item.event | escape }}: {% if item.link %}<a href="{{ item.link }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</span></li>
+    <li><span class="service-date">{{ item.date }}</span><span>{% if item.link %}<a href="{{ item.link }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}, <span class="service-place">{{ item.place }}</span>{% if item.description %}<span class="service-note">{{ item.description }}</span>{% endif %}</span></li>
   {% endfor %}
 </ul>
 

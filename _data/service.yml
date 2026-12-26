@@ -25,16 +25,13 @@ teaching:
 
 talks:
   - date: Nov 2026
-    role: Presenter
     place: Children's National Hospital
     title: "A Prompt is Worth a Thousand Lines: Learning How to Leverage the Best of Agentic Coding"
-    event: Lunch & Learn
+    description: One-hour lecture for staff, principal investigators, and administrators on using AI for coding and automating everyday tasks.
   - date: Oct 2026
-    role: Presenter
     place: Children's National Hospital
     title: "QShield: Securing Neural Networks Against Adversarial Attacks Using Quantum Circuits"
     link: https://arxiv.org/abs/2604.10933
-    event: Staff Presentation
 
 conference:
   - year: 2026
