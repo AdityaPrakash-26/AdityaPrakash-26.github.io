@@ -23,6 +23,19 @@ teaching:
     place: Emory University
     course: CS 326 Analysis of Algorithms
 
+talks:
+  - date: Nov 2026
+    role: Presenter
+    place: Children's National Hospital
+    title: "A Prompt is Worth a Thousand Lines: Learning How to Leverage the Best of Agentic Coding"
+    event: Lunch & Learn
+  - date: Oct 2026
+    role: Presenter
+    place: Children's National Hospital
+    title: "QShield: Securing Neural Networks Against Adversarial Attacks Using Quantum Circuits"
+    link: https://arxiv.org/abs/2604.10933
+    event: Staff Presentation
+
 conference:
   - year: 2026
     text: NeurIPS JUDGe Workshop, Reviewer

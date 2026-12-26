@@ -67,6 +67,13 @@ nav_order: 3
   {% endfor %}
 </ul>
 
+<h2 class="section-heading">Talks</h2>
+<ul class="service-list">
+  {% for item in site.data.service.talks %}
+    <li><span class="service-date">{{ item.date }}</span><span>{{ item.role }}, <span class="service-place">{{ item.place }}</span>, {{ item.event | escape }}: {% if item.link %}<a href="{{ item.link }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</span></li>
+  {% endfor %}
+</ul>
+
 <h2 class="section-heading">Conference Service</h2>
 <ul class="service-list">
   {% for item in site.data.service.conference %}
