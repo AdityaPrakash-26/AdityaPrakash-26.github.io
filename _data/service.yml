@@ -23,7 +23,7 @@ teaching:
     place: Emory University
     course: CS 326 Analysis of Algorithms
 
-talks:
+presentations:
   - date: Nov 2026
     place: Children's National Hospital
     title: "A Prompt is Worth a Thousand Lines: Learning How to Leverage the Best of Agentic Coding"
